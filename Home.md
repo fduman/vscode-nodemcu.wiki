@@ -12,5 +12,6 @@ Only tried in OS X. There may be some problems in other OSes. Extension try to f
 
 Then your lua file optimizes. Comments and spaces deletes. Extension can upload the active lua document only.
 
+![Command Upload](https://github.com/fduman/vscode-nodemcu/releases/download/1.0.2/command.upload.gif)
 
  
